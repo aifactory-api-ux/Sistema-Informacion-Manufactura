@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles for DistroViz */
+html, body {
+  height: 100%;
+}
+body {
+  min-height: 100vh;
+  background-color: theme('colors.gray.50');
+  font-family: theme('fontFamily.sans');
+}
+
+/* Scrollbar styling for dashboard */
+::-webkit-scrollbar {
+  width: 8px;
+  background: theme('colors.gray.100');
+}
+::-webkit-scrollbar-thumb {
+  background: theme('colors.gray.300');
+  border-radius: 4px;
+}
